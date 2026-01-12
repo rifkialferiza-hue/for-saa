@@ -1,0 +1,110 @@
+# for-saa
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 19th Month Anniversary! ❤️</title>
+    <style>
+        /* Tema Warna Pink */
+        body {
+            background-color: #ffe5ec; /* Pink sangat muda */
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #4a4a4a;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(255, 71, 126, 0.2);
+            max-width: 450px;
+            width: 90%;
+            border: 2px solid #ffb3c1;
+        }
+        h1 { 
+            color: #ff4d6d; 
+            margin-bottom: 5px;
+            font-size: 1.8rem;
+        }
+        .sub-header {
+            color: #ff758f;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 20px;
+        }
+        .heart { 
+            font-size: 60px; 
+            color: #ff4d6d; 
+            animation: beat 0.8s infinite; 
+            margin-bottom: 10px;
+        }
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+        .message {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #5c5c5c;
+            min-height: 150px; /* Biar wadah teks stabil */
+            text-align: left;
+            padding: 10px;
+            background: #fff0f3;
+            border-radius: 15px;
+        }
+        .footer {
+            margin-top: 25px;
+            font-size: 0.9rem;
+            color: #ff8fa3;
+            font-style: italic;
+        }
+        .signature {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #c9184a;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">💖</div>
+    <h1>Happy Anniversary!</h1>
+    <span class="sub-header">Month #19</span>
+    
+    <div class="message" id="typing-text"></div>
+    
+    <div class="footer">
+        📅 Sejak: 13 Juni 2024
+        <span class="signature">With Love, Kiki ✨</span>
+    </div>
+</div>
+
+<script>
+    // Pesan darimu
+    const text = "Ga terasa yaa sayangg udah 19 bulan kita ngejalanin hubungan ini, siapa sangka kita udah berhasil bertahan melewati badai ini sayangg, kiki bangga kali bisa nemanin proses saa sampe sejauh ini makasihh ya sayangg udah disamping kiki terus, kiki cuman pengen hubungan ini sampe selamanya sayangg, harapan kiki kedepannya kita bisa ngelewatin apapun rintangan kita sayanggg! kikii sayanggg kali sama saa ✨";
+    
+    let i = 0;
+    function typeWriter() {
+        if (i < text.length) {
+            document.getElementById("typing-text").innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typeWriter, 45); // Kecepatan mengetik
+        }
+    }
+
+    // Jalankan efek mengetik saat halaman dibuka
+    window.onload = typeWriter;
+</script>
+
+</body>
+</html>
